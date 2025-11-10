@@ -1,0 +1,37 @@
+# Exclude everything except the plugin directory and root files
+*
+
+# But include root files
+!.gitignore
+!README.md
+
+# Include the plugin directory structure
+!Organizr/
+!Organizr/api/
+!Organizr/api/plugins/
+!Organizr/api/plugins/bookmarkImporter/
+!Organizr/api/plugins/bookmarkImporter/**
+
+# Exclude common files that shouldn't be in the repo
+*.log
+*.tmp
+*.cache
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.bak
+
+# Exclude any test data or personal files
+bookmarks_*.html
+chrome_tabs.json
+docker-compose.yml
+organizr-data/
+
+# Exclude PNG files except plugin logo
+*.png
+!Organizr/api/plugins/bookmarkImporter/*.png
+
